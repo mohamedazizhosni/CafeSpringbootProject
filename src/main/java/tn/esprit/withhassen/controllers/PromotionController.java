@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @AllArgsConstructor
-@RequestMapping
+@RequestMapping("/Promotion")
 public class PromotionController {
     private PromotionService promotionService;
     @PostMapping("/post")

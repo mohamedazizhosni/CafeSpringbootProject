@@ -1,16 +1,14 @@
 package tn.esprit.withhassen.controllers;
 
-import io.swagger.v3.oas.annotations.parameters.RequestBody;
 import lombok.AllArgsConstructor;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
+import tn.esprit.withhassen.DTO.ArticleDTO;
 import tn.esprit.withhassen.entities.Article;
 import tn.esprit.withhassen.services.ArticleService;
 
 import java.util.List;
-
-@Controller
-@RequestMapping
+@RestController
+@RequestMapping("/Article")
 @AllArgsConstructor
 public class ArticleController  {
     final ArticleService articleService;
@@ -29,5 +27,9 @@ public class ArticleController  {
     @GetMapping("/getById/{id}")
     public Article getArticleById(@PathVariable Long id) {
         return articleService.getArticle(id);
+    }
+    @GetMapping("/get/{id}")
+    public ArticleDTO getArticleDTO(@PathVariable Long id) {
+        return articleService.getArticleDTO(id);
     }
 }

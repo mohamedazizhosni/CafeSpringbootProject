@@ -4,11 +4,12 @@ import lombok.AllArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 import tn.esprit.withhassen.entities.Commande;
 import tn.esprit.withhassen.services.CommandeService;
+import tn.esprit.withhassen.DTO.CommandeDTO;
 
 import java.util.List;
 
 @RestController
-@RequestMapping
+@RequestMapping("/Commande")
 @AllArgsConstructor
 public class CommandeController {
     final CommandeService commandeService;
@@ -27,5 +28,9 @@ public class CommandeController {
     @GetMapping("/getOneCommande/{id}")
     public Commande getOneCommande(@PathVariable Long id) {
         return commandeService.getCommandeById(id);
+    }
+    @GetMapping("/getID/{id}")
+    public CommandeDTO getID(@PathVariable Long id) {
+        return commandeService.GetCommandesById(id);
     }
 }

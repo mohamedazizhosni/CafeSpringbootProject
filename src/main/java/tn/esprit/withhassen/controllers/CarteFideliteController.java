@@ -1,7 +1,6 @@
 package tn.esprit.withhassen.controllers;
 
 import lombok.AllArgsConstructor;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 import tn.esprit.withhassen.entities.CarteFidelite;
 import tn.esprit.withhassen.services.CarteFideliteService;
@@ -9,7 +8,7 @@ import tn.esprit.withhassen.services.CarteFideliteService;
 import java.util.List;
 
 @RestController
-@RequestMapping
+@RequestMapping("/CarteFidelite")
 @AllArgsConstructor
 
 

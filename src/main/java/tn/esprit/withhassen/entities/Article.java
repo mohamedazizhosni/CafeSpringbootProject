@@ -20,6 +20,7 @@ public class Article {
 
     String nomArticle;
     float prixArticle;
+    @Enumerated(EnumType.STRING)
     TypeArticle typeArticle;
 
     @OneToMany(mappedBy = "article")

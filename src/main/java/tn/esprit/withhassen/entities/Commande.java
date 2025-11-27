@@ -20,6 +20,7 @@ public class Commande {
     Long idCommande;
     LocalDate dateCommande;
     float totalCommande;
+    @Enumerated(EnumType.STRING)
     StatusCommande statusCommande;
     @ManyToOne()
     Client client;

@@ -9,7 +9,7 @@ import tn.esprit.withhassen.services.ClientService;
 import java.util.List;
 
 @RestController
-@RequestMapping
+@RequestMapping("/Client")
 @AllArgsConstructor
 
 
